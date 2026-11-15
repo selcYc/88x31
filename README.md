@@ -1,8 +1,8 @@
 # 88x31
 
-Animated 88×31 buttons in the old-web style. 200 so far.
+Animated 88×31 buttons in the old-web style. 201 so far.
 
-千禧年风格的 88×31 动图按钮，目前 200 张。
+千禧年风格的 88×31 动图按钮，目前 201 张。
 
 Take whatever you like, no credit needed. Hover a button to see its file name.
 
@@ -67,6 +67,7 @@ Take whatever you like, no credit needed. Hover a button to see its file name.
 <img src="gif/popn_buttons.gif" width="88" height="31" alt="popn_buttons" title="popn_buttons">
 <img src="gif/sdvx_lasers.gif" width="88" height="31" alt="sdvx_lasers" title="sdvx_lasers">
 <img src="gif/maimai_ring.gif" width="88" height="31" alt="maimai_ring" title="maimai_ring">
+<img src="gif/jubeat_panels.gif" width="88" height="31" alt="jubeat_panels" title="jubeat_panels">
 <img src="gif/headphones.gif" width="88" height="31" alt="headphones" title="headphones">
 <img src="gif/cd_spin.gif" width="88" height="31" alt="cd_spin" title="cd_spin">
 <img src="gif/cassette.gif" width="88" height="31" alt="cassette" title="cassette">
