@@ -1,8 +1,8 @@
 # 88x31
 
-Animated 88×31 buttons in the old-web style. 201 so far.
+Animated 88×31 buttons in the old-web style. 208 so far.
 
-千禧年风格的 88×31 动图按钮，目前 201 张。
+千禧年风格的 88×31 动图按钮，目前 208 张。
 
 Take whatever you like, no credit needed. Hover a button to see its file name.
 
@@ -40,6 +40,13 @@ Take whatever you like, no credit needed. Hover a button to see its file name.
 <img src="gif/claudish.gif" width="88" height="31" alt="claudish" title="claudish">
 <img src="gif/thinking.gif" width="88" height="31" alt="thinking" title="thinking">
 <img src="gif/context_full.gif" width="88" height="31" alt="context_full" title="context_full">
+<img src="gif/token_burn.gif" width="88" height="31" alt="token_burn" title="token_burn">
+<img src="gif/swarm_it.gif" width="88" height="31" alt="swarm_it" title="swarm_it">
+<img src="gif/zerg_it.gif" width="88" height="31" alt="zerg_it" title="zerg_it">
+<img src="gif/rage_prompt.gif" width="88" height="31" alt="rage_prompt" title="rage_prompt">
+<img src="gif/swarm_war.gif" width="88" height="31" alt="swarm_war" title="swarm_war">
+<img src="gif/swarm_sos.gif" width="88" height="31" alt="swarm_sos" title="swarm_sos">
+<img src="gif/swarm_less.gif" width="88" height="31" alt="swarm_less" title="swarm_less">
 </p>
 
 ## Rhythm & music
