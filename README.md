@@ -1,8 +1,8 @@
 # 88x31
 
-Animated 88×31 buttons in the old-web style. 208 so far.
+Animated 88×31 buttons in the old-web style. 209 so far.
 
-千禧年风格的 88×31 动图按钮，目前 208 张。
+千禧年风格的 88×31 动图按钮，目前 209 张。
 
 Take whatever you like, no credit needed. Hover a button to see its file name.
 
@@ -69,6 +69,7 @@ Take whatever you like, no credit needed. Hover a button to see its file name.
 <img src="gif/iidx_lanes.gif" width="88" height="31" alt="iidx_lanes" title="iidx_lanes">
 <img src="gif/iidx_lamps.gif" width="88" height="31" alt="iidx_lamps" title="iidx_lamps">
 <img src="gif/iidx_gauge.gif" width="88" height="31" alt="iidx_gauge" title="iidx_gauge">
+<img src="gif/kecak.gif" width="88" height="31" alt="kecak" title="kecak">
 <img src="gif/kaiden.gif" width="88" height="31" alt="kaiden" title="kaiden">
 <img src="gif/taiko_notes.gif" width="88" height="31" alt="taiko_notes" title="taiko_notes">
 <img src="gif/popn_buttons.gif" width="88" height="31" alt="popn_buttons" title="popn_buttons">
