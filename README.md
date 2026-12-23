@@ -1,8 +1,8 @@
 # 88x31
 
-Animated 88×31 buttons in the old-web style. 216 so far.
+Animated 88×31 buttons in the old-web style. 217 so far.
 
-千禧年风格的 88×31 动图按钮，目前 216 张。
+千禧年风格的 88×31 动图按钮，目前 217 张。
 
 Take whatever you like, no credit needed. Hover a button to see its file name.
 
@@ -203,6 +203,7 @@ Take whatever you like, no credit needed. Hover a button to see its file name.
 
 <p>
 <img src="gif/six_seven.gif" width="88" height="31" alt="six_seven" title="six_seven">
+<img src="gif/six_seven_2027.gif" width="88" height="31" alt="six_seven_2027" title="six_seven_2027">
 <img src="gif/brainrot.gif" width="88" height="31" alt="brainrot" title="brainrot">
 <img src="gif/you_are_an_idiot.gif" width="88" height="31" alt="you_are_an_idiot" title="you_are_an_idiot">
 <img src="gif/git_gud.gif" width="88" height="31" alt="git_gud" title="git_gud">
